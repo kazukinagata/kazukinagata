@@ -6,7 +6,7 @@ StoreHero の CPO として、ナレッジワーカーの組織に AI エージ�
 10人ほどのメンバーが、自分の仕事をスキルにして配り合い、AI と一緒に根拠を示してレビューし合う場を作りました。いま200を超えるスキルの大半は、現場のメンバーが書いたものです。
 私の仕事は、その土台を作り、規範が守られているかを測り、守られないものを文章ではなく仕組みで直すこと。職種の違うチームを1つにまとめ、仕事の進め方そのものをエージェント前提に組み替えるところまで含みます。
 
-その前は、子ども専門の出張撮影サービスを8年ほど経営し、畳みました。
+その前は、会社を起こして子ども専門の出張撮影サービスを9年ほど経営し、畳みました。
 さらに前は損保の資産運用（証券アナリスト）と、慶應ビジネススクール。
 経営の言葉と、自分で書くコードの両方で話します。
 
@@ -30,4 +30,4 @@ StoreHero の CPO として、ナレッジワーカーの組織に AI エージ�
 ---
 
 I redesign how knowledge-work organizations run, with AI agents in production — not just the tools, but the teams and workflows around them.
-CPO at StoreHero. Previously a founder (8 years) and an asset manager / CMA. MBA, Keio Business School.
+CPO at StoreHero. Previously a founder (9 years) and an asset manager / CMA. MBA, Keio Business School.
