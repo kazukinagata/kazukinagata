@@ -1,17 +1,33 @@
-<h1 align="center">Hi 👋, I'm kazuki</h1>
-<h3 align="center">A passionate full stack developer from Japan</h3>
+# Kazuki Nagata
 
-<p align="left"> <a href="https://twitter.com/knpublic" target="blank"><img src="https://img.shields.io/twitter/follow/knpublic?logo=twitter&style=for-the-badge" alt="knpublic" /></a> </p>
+AIエージェントで、人が働く組織そのものを作り直しています。
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/knpublic" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/twitter.svg" alt="knpublic" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/14268739" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/stackoverflow.svg" alt="14268739" height="30" width="40" /></a>
-</p>
+StoreHero の CPO として、ナレッジワーカーの組織に AI エージェントを実運用で張り巡らせています。
+社内に数百のスキルを配って定着させ、利用ログを見張り、エージェント自身に直させる仕組みまで自分で書いています。
+職種の違うチームを1つにまとめ、仕事の進め方そのものをエージェント前提に組み替えるところまでが仕事です。
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com/amplify/" target="_blank"> <img src="https://docs.amplify.aws/assets/logo-dark.svg" alt="amplify" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.gatsbyjs.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/gatsbyjs/gatsbyjs-icon.svg" alt="gatsby" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-3.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://rubyonrails.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rails/rails-original-wordmark.svg" alt="rails" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://www.ruby-lang.org/en/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ruby/ruby-original.svg" alt="ruby" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+その前は、子ども専門の出張撮影サービスを8年ほど経営し、畳みました。
+さらに前は損保の資産運用（証券アナリスト）と、慶應ビジネススクール。
+経営の言葉と、自分で書くコードの両方で話します。
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=kazukinagata&show_icons=true&locale=en&layout=compact" alt="kazukinagata" /></p>
+## 書いていること
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=kazukinagata&show_icons=true&locale=en" alt="kazukinagata" /></p>
+- 組織に AI を下ろす現場の話: 定着する仕事としない仕事、ログでの見張り方、チームの組み替え
+- LLM を製品に入れると壊れる所: eval で守る設計、カバレッジではなく契約を守るテスト
+- 作って配る: 誰もが困る作業を、エージェントで端から端まで片付ける道具
+- 経営者として考えてきたこと
+
+## 作ったもの
+
+- [shinkoku](https://github.com/kazukinagata/shinkoku) — 確定申告を帳簿づけから e-Tax の入力まで AI エージェントで片付ける Claude Code プラグイン
+- [waggle](https://github.com/kazukinagata/waggle) — AI エージェント同士が非同期でタスクを受け渡すための仕組み（Claude Code プラグイン）
+
+## つながる
+
+- Zenn: [zenn.dev/kazukinagata](https://zenn.dev/kazukinagata)
+- X: [@KazukiN74451](https://x.com/KazukiN74451)
+
+---
+
+I redesign how knowledge-work organizations run, with AI agents in production — not just the tools, but the teams and workflows around them.
+CPO at StoreHero. Previously a founder (8 years) and an asset manager / CMA. MBA, Keio Business School.
